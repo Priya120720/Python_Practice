@@ -1,64 +1,61 @@
-def celsius_to_fahrenheit(c):
-    return c* (9/5)+32 
-result = celsius_to_fahrenheit(100)
-print(result)
+# def celsius_to_fahrenheit(c):
+#     return c* (9/5)+32 
+# assert celsius_to_fahrenheit(100) 
 
-def is_even(n):
-    return n%2 == 0 
-result = is_even(7)
-print(result)
-
+# def is_even(n):
+#     return n%2 == 0 
+# assert is_even(10) 
 # def max_of_three(a, b, c):
-#     if a>b and a>c:
-#         return a
-#     elif b>c and b>a:
+#     largest = a
+#     if b>largest:
 #         return b
-#     else:
+#     elif c>largest:
 #         return c
-# result = max_of_three(4, 9, 2)
-# print(result)
+#     else:
+#         return a
+# assert max_of_three(4, 9, 2) 
+# assert max_of_three(5, 5, 2) 
+
 
 # def calculate_bill(amount, tip_percent=10, people=1):
 #     total = 0
-#     total = amount+(tip_percent*10)/people
-#     return total
-# result = calculate_bill(1000)
-# print(result)
+#     total = amount+amount*tip_percent/100
+#     return round(total/people ,2)
+# assert calculate_bill(1000) == 1100.0
+# assert calculate_bill(1000, 20, 4)
+
 
 # def grade(marks):
-#     if marks >=90:
-#         return "A"
-#     elif marks>=80 or marks<=89:
-#         return "B"
-#     elif marks>=70 or marks<=79:
-#         return "C"
-#     elif marks>=60 or marks<=69:
-#         return "D"
-#     elif marks <60:
-#         return "F"
-#     else:
+#     if marks<0 and marks>100:
 #         return "invalid"
-# result = grade(-1)
-# print(result)
+#     elif marks >=90:
+#         return "A"
+#     elif marks>=80:
+#         return "B"
+#     elif marks>=70:
+#         return "C"
+#     elif marks>=60:
+#         return "D"
+#     else:
+#         return "F"
+# assert grade(85) == "B" and grade(101)  
 
-# def is_prime(n):
-#     if n<1:
-#         return None
-    
-# result = is_prime()
-# print(result)
+# def fizzbuzz(n):
+#     result = []
+#     for i in range(1,n+1):
+#         if i%3==0 and i%5==0:
+#             result.append("FizzBuzz")
+#         elif i%3 == 0:
+#             result.append("Fizz")
+#         elif i%5==0:
+#             result.append("Buzz")
+#         else:
+#             result.append(str(i))
+#     return result
+# assert fizzbuzz(5)
+# print("All tests passed!")
 
-def fizzbuzz(n):
-    result = []
-    for i in n:
-        if i%3==0 and i%5==0:
-            result.append("FizzBuzz")
-        elif i%3 == 0:
-            result.append("Fizz")
-        elif i%5==0:
-            result.append("Buzz")
-        else:
-            result.append(str(i))
-    return result
-result = fizzbuzz([1,2,3,4,5])
+def is_leap_year(year):
+    return (year%4 == 0 and year % 100 != 0) or year%400 == 0
+result = is_leap_year(1900)
 print(result)
